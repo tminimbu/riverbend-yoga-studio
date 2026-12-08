@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workshops and Events | Riverbend Yoga Studio</title>
+</head>
+<body>
+  <header>
+    <img src="media/yoga-logo_c.png" alt="Riverbend Yoga Studio" width="180">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Workshops and Events</h1>
+    <section>
+      <h2>Monthly workshops</h2>
+      <ul>
+        <li>First Saturday: Yoga for Beginners, 11 AM</li>
+        <li>Second Saturday: Mindful Breathing, 11 AM</li>
+        <li>Third Saturday: Rest and Restore, 11 AM</li>
+      </ul>
+      <figure>
+        <img src="media/yoga-workshop_c.png" width="320"
+          alt="Instructor guiding seated yoga participants on mats">
+        <figcaption>Students practicing together in a guided workshop.</figcaption>
+      </figure>
+    </section>
+    <section>
+      <h2>Request a spot</h2>
+      <p>Fields marked required must be completed. This practice form
+        checks input but does not send a reservation.</p>
+      <form action="events.html" method="get">
+        <p><label for="name">Full name (required)</label><br>
+          <input id="name" name="name" type="text" required></p>
+        <p><label for="email">Email (required)</label><br>
+          <input id="email" name="email" type="email" required></p>
+        <p><label for="interest">Class or event interest (required)</label><br>
+          <select id="interest" name="interest" required>
+            <option value="">Choose an option</option>
+            <option>Gentle Yoga</option>
+            <option>Vinyasa</option>
+            <option>Restorative Yoga</option>
+            <option>Private session</option>
+            <option>Yoga for Beginners workshop</option>
+            <option>Mindful Breathing workshop</option>
+            <option>Rest and Restore workshop</option>
+          </select></p>
+        <fieldset>
+          <legend>Experience level (required)</legend>
+          <input type="radio" id="beginner" name="experience"
+            value="beginner" required>
+          <label for="beginner">Beginner</label><br>
+          <input type="radio" id="some" name="experience" value="some">
+          <label for="some">Some experience</label><br>
+          <input type="radio" id="advanced" name="experience" value="advanced">
+          <label for="advanced">Experienced</label>
+        </fieldset>
+        <fieldset>
+          <legend>Preferred contact method (required)</legend>
+          <input type="radio" id="by-email" name="contact" value="email" required>
+          <label for="by-email">Email</label><br>
+          <input type="radio" id="by-phone" name="contact" value="phone">
+          <label for="by-phone">Phone</label>
+          <p><label for="phone">Phone number (if preferred)</label><br>
+            <input type="tel" id="phone" name="phone"></p>
+        </fieldset>
+        <p><label for="message">Message (required)</label><br>
+          <textarea id="message" name="message" rows="5" cols="30"
+            required minlength="10" maxlength="500"></textarea></p>
+        <button type="submit">Request a spot</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Riverbend Yoga Studio | Movement for every body.</p>
+  </footer>
+</body>
+</html>
